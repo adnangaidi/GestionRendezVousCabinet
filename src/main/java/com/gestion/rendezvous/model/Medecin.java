@@ -21,7 +21,7 @@ public class Medecin extends User{
     private List<RendezVous> rendezVous=new ArrayList<>();
     @OneToOne(mappedBy = "medecin")
     private PlanninException exception;
-    public Medecin(String nom, String prenom, String email,
+    public Medecin(Long f,String nom, String prenom, String email,
                    String telephone, String adresse, String sexe,boolean active){
         super(null, nom, prenom, email, telephone, adresse, sexe,active);
 

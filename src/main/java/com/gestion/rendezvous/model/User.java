@@ -7,9 +7,9 @@ import java.util.Date;
 
 
 @MappedSuperclass
-@AllArgsConstructor @NoArgsConstructor @Getter @Setter @ToString
+@NoArgsConstructor @AllArgsConstructor  @Getter @Setter @ToString
 public class User {
-    @Id
+	@Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String nom;
